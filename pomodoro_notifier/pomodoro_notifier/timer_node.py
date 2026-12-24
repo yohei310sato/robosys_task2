@@ -4,7 +4,7 @@ from std_msgs.msg import String
 
 
 class PomodoroTimerNode(Node):
-    """Publish remaining seconds and phase transitions for a Pomodoro session."""
+    """Publish Pomodoro phase and remaining seconds."""
 
     def __init__(self) -> None:
         super().__init__('pomodoro_timer')
