@@ -15,8 +15,8 @@ setup(
     zip_safe=True,
     maintainer='yohei',
     maintainer_email='youpeyi1110@icloud.com',
-    description='TODO: Package description',
-    license='TODO: License declaration',
+    description='Pomodoro timer notifier ROS 2 package',
+    license='BSD-3-Clause',
     extras_require={
         'test': [
             'pytest',
@@ -24,6 +24,7 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            'pomodoro_timer = pomodoro_notifier.timer_node:main',
         ],
     },
 )
